@@ -7,6 +7,9 @@
 
 Í dag afhentum við verkefni  Touchy-Feely Lamp
 
+![mynd](https://github.com/OmarAltabbaa/VESMI1/blob/master/mynd.jpeg)
+
+
 
 
 
